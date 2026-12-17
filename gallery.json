@@ -1,0 +1,152 @@
+{
+  "pharmacy-management": [
+    {
+      "src": "./app3dmedical-ui-concept.webp",
+      "kind": "illustration",
+      "caption": {
+        "en": "AI-generated frontend concept for App3DMedical: inventory and batch tracking across two stores. All figures, locations, product rows and statuses are demonstration data; not an actual application screenshot.",
+        "fr": "Maquette d’interface générée pour App3DMedical : gestion des stocks et lots dans deux magasins. Les chiffres, emplacements, produits et statuts sont fictifs ; ce n’est pas une capture réelle."
+      }
+    }
+  ],
+  "atlas-hotel-manager": [
+    {
+      "src": "./atlas-hotel-ui-concept.webp",
+      "kind": "illustration",
+      "caption": {
+        "en": "AI-generated hotel property management interface concept, featuring a room and reservations calendar. Property, customer and financial data are fictional; not an actual application screenshot.",
+        "fr": "Maquette d’interface générée pour la gestion hôtelière : planning des chambres et réservations. L’établissement, les clients et les montants sont fictifs ; ce n’est pas une capture réelle."
+      }
+    }
+  ],
+  "hotel-economat": [
+    {
+      "src": "./atlas-economat-ui-concept.webp",
+      "kind": "illustration",
+      "caption": {
+        "en": "AI-generated concept for the hotel inventory and supply management interface. The stock quantities and item records are sample data; not an actual application screenshot.",
+        "fr": "Maquette d’interface générée pour l’économat hôtelier et le suivi des approvisionnements. Les quantités et références sont fictives ; ce n’est pas une capture réelle."
+      }
+    }
+  ],
+  "altine-gold": [
+    {
+      "src": "./altine-gold-ui-concept.webp",
+      "kind": "illustration",
+      "caption": {
+        "en": "AI-generated jewelry stock and label-printing interface concept. Product photos, references, quantities, prices and currency are illustrative; not an actual application screenshot.",
+        "fr": "Maquette d’interface générée pour le stock de bijouterie et l’impression des étiquettes. Les produits, références, quantités, prix et devise sont illustratifs ; ce n’est pas une capture réelle."
+      }
+    }
+  ],
+  "spa-management": [
+    {
+      "src": "./wellness-beauty-ui-concept.webp",
+      "kind": "illustration",
+      "caption": {
+        "en": "AI-generated wellness and beauty planning concept for spa, hammam, hair salon and beauty treatments. The displayed brand, appointments and customer information are fictional; not an actual application screenshot.",
+        "fr": "Maquette d’interface générée pour le planning SPA, hammam, coiffure et soins esthétiques. La marque, les rendez-vous et les clients affichés sont fictifs ; ce n’est pas une capture réelle."
+      }
+    }
+  ],
+  "task-management": [
+    {
+      "src": "./task-management-ui-concept.webp",
+      "kind": "illustration",
+      "caption": {
+        "en": "AI-generated frontend concept showing task assignment, assignees, search and task statuses. All task records and people are fictional; not an original screenshot.",
+        "fr": "Maquette d’interface générée pour l’attribution et le suivi des tâches, la recherche et les statuts. Les tâches et utilisateurs sont fictifs ; ce n’est pas une capture réelle."
+      }
+    }
+  ],
+  "parking-web": [
+    {
+      "src": "./parking-web-ui-concept.webp",
+      "kind": "illustration",
+      "caption": {
+        "en": "AI-generated parking-management frontend concept illustrating vehicle entries and exits, customers and occupancy. All vehicle and customer records are fictional; not an original screenshot.",
+        "fr": "Maquette d’interface générée pour la gestion du parking : entrées, sorties, véhicules, clients et occupation. Les données sont fictives ; ce n’est pas une capture réelle."
+      }
+    }
+  ],
+  "yacht-locator": [
+    {
+      "src": "./yacht-locator-ui-concept.webp",
+      "kind": "illustration",
+      "caption": {
+        "en": "AI-generated Android interface concept for locating yachts on a map and viewing owner, port and boat details. The map and records are illustrative; not an original screenshot.",
+        "fr": "Maquette d’interface Android générée pour la localisation des yachts et la consultation des fiches des bateaux, ports et propriétaires. La carte et les fiches sont illustratives ; ce n’est pas une capture réelle."
+      }
+    }
+  ],
+  "hotel-ical-sync": [
+    {
+      "src": "./hotel-ical-sync-ui-concept.webp",
+      "kind": "illustration",
+      "caption": {
+        "en": "AI-generated frontend concept illustrating room-level calendar synchronization, blocked periods and sample iCal feed activity. The interface and data are hypothetical; not an original screenshot or confirmation of production rollout.",
+        "fr": "Maquette d’interface générée pour la synchronisation iCal par chambre, les périodes bloquées et les activités de synchronisation. L’interface et les données sont fictives ; ce n’est ni une capture réelle ni une preuve de mise en production."
+      }
+    }
+  ],
+  "licence-reminder": [
+    {
+      "src": "./licence-reminder-ui-concept.webp",
+      "kind": "illustration",
+      "caption": {
+        "en": "AI-generated administrative interface concept illustrating expiry detection, notification history and a 14-day reminder window. The sample records and interface are fictional; not an original screenshot.",
+        "fr": "Maquette d’interface administrative générée pour la détection des expirations, l’historique des notifications et la fenêtre de rappel de 14 jours. Les fiches et l’interface sont fictives ; ce n’est pas une capture réelle."
+      }
+    }
+  ],
+  "pharmacy-mobile": [
+    {
+      "src": "./pharmacy-mobile-ui-concept.webp",
+      "kind": "illustration",
+      "caption": {
+        "en": "AI-generated mobile pharmacy-management interface concept. Screens and stock records illustrate possible workflows only; not original application screenshots.",
+        "fr": "Maquette d’interface mobile générée pour la gestion pharmaceutique. Les écrans et données de stock illustrent des processus possibles ; ce ne sont pas des captures réelles."
+      }
+    }
+  ],
+  "business-applications": [
+    {
+      "src": "./business-applications-ui-concept.webp",
+      "kind": "illustration",
+      "caption": {
+        "en": "AI-generated visual overview of separate hospitality, jewelry and pharmacy workflows. The interfaces and sample records are illustrative, not screenshots of deployed systems.",
+        "fr": "Présentation visuelle générée de processus distincts d’hôtellerie, de bijouterie et de gestion pharmaceutique. Les interfaces et données sont illustratives ; ce ne sont pas des captures de systèmes déployés."
+      }
+    }
+  ],
+  "smart-parking": [
+    {
+      "src": "./smart-parking-ui-concept.webp",
+      "kind": "illustration",
+      "caption": {
+        "en": "AI-generated embedded-systems simulation concept illustrating ESP32 vehicle detection and servo barrier control. The circuit and code are illustrative, not actual lab output or a validated wiring guide.",
+        "fr": "Concept de simulation embarquée généré illustrant la détection de véhicules sur ESP32 et la commande de barrière par servomoteur. Le circuit et le code sont illustratifs ; ce n’est ni une capture de TP ni un schéma validé."
+      }
+    }
+  ],
+  "esp32-labs": [
+    {
+      "src": "./esp32-labs-ui-concept.webp",
+      "kind": "illustration",
+      "caption": {
+        "en": "AI-generated lab simulation concept illustrating traffic-light and temperature-alert exercises. Circuits and sample code are illustrative, not actual Wokwi screenshots or validated wiring guides.",
+        "fr": "Concept de simulation de TP généré illustrant le feu tricolore et l’alerte thermique. Les circuits et le code sont illustratifs ; ce ne sont ni des captures Wokwi réelles ni des schémas validés."
+      }
+    }
+  ],
+  "docker-lab": [
+    {
+      "src": "./docker-lab-ui-concept.webp",
+      "kind": "illustration",
+      "caption": {
+        "en": "AI-generated developer-workspace concept for local Docker image building, container lifecycle and log inspection. Terminal output is illustrative; not a screenshot or evidence of production deployment.",
+        "fr": "Maquette d’environnement de développement générée pour la construction d’images Docker, le cycle de vie des conteneurs et la consultation des journaux. Les sorties de terminal sont illustratives ; ce n’est ni une capture réelle ni une preuve de déploiement en production."
+      }
+    }
+  ]
+}
